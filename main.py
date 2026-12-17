@@ -7,12 +7,13 @@ class ListApp:
 
   def menu(self):
     print("\n=== TO-DO MANAGER ===")
+    print("0. Exit")
     print("1. View all tasks")
     print("2. View unfinished tasks")
     print("3. View finished tasks")
     print("4. Add a task")
     print("5. Mark task as done")
-    print("6. Exit")
+    
 
   def execute(self):
     self.menu()

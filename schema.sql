@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS to_do(
+  id INTEGER,
+  task TEXT NOT NULL,
+  is_done INTEGER NOT NULL CHECK(is_done IN (0,1)),
+  PRIMARY KEY("id")
+);
